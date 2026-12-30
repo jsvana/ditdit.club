@@ -3,7 +3,7 @@
   {
    "id": 2260769,
    "callsign": "YO3ARG",
-   "fname": "Petre",
+   "fname": "Alex",
    "surname": "",
    "city": "CWO",
    "state": "SKCC #31215",
@@ -57,20 +57,11 @@
   {
    "id": 3168841,
    "callsign": "AI5BE",
-   "fname": "Timothy P",
+   "fname": "Timothy",
    "surname": "",
    "city": "CWO",
    "state": "CWops #3874",
    "country": ""
-  },
-  {
-   "id": 3171669,
-   "callsign": "K7CO",
-   "fname": "Jon T",
-   "surname": "",
-   "city": "CWO",
-   "state": "CWops #3637",
-   "country": "SKCC #1300"
   },
   {
    "id": 3195490,
@@ -80,6 +71,15 @@
    "city": "CWO",
    "state": "CWops #3991",
    "country": "SKCC #26702"
+  },
+  {
+   "id": 3196626,
+   "callsign": "KD9WI",
+   "fname": "Aidan",
+   "surname": "",
+   "city": "CWO",
+   "state": "",
+   "country": ""
   },
   {
    "id": 3199024,
@@ -195,7 +195,7 @@
    "fname": "Elly",
    "surname": "",
    "city": "CWO",
-   "state": "",
+   "state": "SKCC #31425",
    "country": ""
   },
   {
@@ -231,7 +231,7 @@
    "fname": "Devan",
    "surname": "",
    "city": "CWO",
-   "state": "",
+   "state": "SKCC #31557",
    "country": ""
   },
   {
@@ -276,7 +276,34 @@
    "fname": "Stephen",
    "surname": "",
    "city": "CWO",
+   "state": "SKCC #31656",
+   "country": ""
+  },
+  {
+   "id": 3228894,
+   "callsign": "KM7COJ",
+   "fname": "Joshua",
+   "surname": "",
+   "city": "CWO",
    "state": "",
+   "country": ""
+  },
+  {
+   "id": 3229192,
+   "callsign": "KD0NZL",
+   "fname": "Matthew",
+   "surname": "",
+   "city": "CWO",
+   "state": "SKCC #31445",
+   "country": ""
+  },
+  {
+   "id": 3229757,
+   "callsign": "K3TEA",
+   "fname": "Tesa",
+   "surname": "",
+   "city": "CWO",
+   "state": "SKCC #31233",
    "country": ""
   }
  ]
