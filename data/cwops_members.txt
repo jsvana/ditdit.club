@@ -1,5 +1,5 @@
 # CWops Callsign Notes for Ham2K PoLo
-# Generated: 2026-12-30 21:57:55 UTC
+# Generated: 2026-12-30 22:58:07 UTC
 # Do not edit manually - this file is auto-generated
 
 AA0FO 🎹 MARSHALL R CWops #1532
@@ -9,6 +9,7 @@ AA0RS 🎹 DAVID R CWops #2222
 AA0YY 🎹 MARK B CWops #2809
 AA0Z 🎹 KYLE T CWops #3392
 AA1K 🎹 Jon P CWops #2055
+AA1LN 🎹 Nicholas J CWops #4065
 AA1V 🎹 DONALD F CWops #53
 AA2AD 🎹 Peter C CWops #2162
 AA2CW 🎹 Philippe CWops #1842
