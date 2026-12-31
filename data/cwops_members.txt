@@ -1,5 +1,5 @@
 # CWops Callsign Notes for Ham2K PoLo
-# Generated: 2026-12-31 02:59:00 UTC
+# Generated: 2026-12-31 03:59:11 UTC
 # Do not edit manually - this file is auto-generated
 
 AA0FO 🎹 MARSHALL R CWops #1532
@@ -1187,7 +1187,6 @@ K9NW 🎹 CWops #2534
 K9OM 🎹 CWops #1440
 K9OR 🎹 CWops #147
 K9OZ 🎹 CWops #852
-K9PLX 🎹 CWops #2839
 K9PM 🎹 CWops #2573
 K9RS 🎹 CWops #218
 K9TM 🎹 CWops #4050
@@ -1910,7 +1909,6 @@ N5IR 🎹 CWops #799
 N5JB 🎹 CWops #2980
 N5JR 🎹 CWops #1229
 N5KD 🎹 CWops #2800
-N5KT 🎹 CWops #1606
 N5KW 🎹 CWops #1863
 N5KY 🎹 CWops #401
 N5LB 🎹 CWops #1691
@@ -2117,7 +2115,6 @@ NF9V 🎹 CWops #593
 NG0C 🎹 CWops #2918
 NG1R 🎹 CWops #2087
 NG2H 🎹 CWops #1477
-NG2J 🎹 CWops #2869
 NG5U 🎹 CWops #1338
 NG7A 🎹 CWops #2206
 NG7M 🎹 CWops #1201
@@ -3062,7 +3059,6 @@ W8EH 🎹 CWops #2656
 W8EWH 🎹 CWops #2911
 W8FJ 🎹 CWops #201
 W8FN 🎹 CWops #1864
-W8HFY 🎹 CWops #3742
 W8HW 🎹 CWops #958
 W8IQ 🎹 CWops #755
 W8JH 🎹 CWops #3920
