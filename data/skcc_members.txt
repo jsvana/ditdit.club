@@ -1,5 +1,5 @@
 # SKCC Callsign Notes for Ham2K PoLo
-# Generated: 2026-12-31 19:02:27 UTC
+# Generated: 2026-12-31 20:02:41 UTC
 # Do not edit manually - this file is auto-generated
 
 A2NEW 🔑 SKCC #30876
@@ -27793,6 +27793,7 @@ WB0DHB 🔑 SKCC #23206
 WB0DML 🔑 SKCC #6739
 WB0DVM 🔑 SKCC #5312
 WB0FDJ 🔑 SKCC #5224T
+WB0FMS 🔑 Robert G SKCC #31747
 WB0FNA 🔑 SKCC #18292
 WB0FNZ 🔑 SKCC #510
 WB0HTW 🔑 SKCC #27835
