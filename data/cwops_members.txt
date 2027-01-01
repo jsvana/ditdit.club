@@ -1,5 +1,5 @@
 # CWops Callsign Notes for Ham2K PoLo
-# Generated: 2027-01-01 17:07:10 UTC
+# Generated: 2027-01-01 18:07:23 UTC
 # Do not edit manually - this file is auto-generated
 
 AA0FO 🎹 MARSHALL R CWops #1532
@@ -646,6 +646,7 @@ JE1TRV 🎹 CWops #141
 JF1UOW 🎹 CWops #3452
 JF1UOX 🎹 CWops #3011
 JF3KNW 🎹 CWops #394
+JG8NQJ 🎹 Take CWops #4067
 JH1GNU 🎹 CWops #713
 JH1JDI 🎹 CWops #1199
 JI1RXQ 🎹 CWops #2223
