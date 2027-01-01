@@ -1,5 +1,5 @@
 # SKCC Callsign Notes for Ham2K PoLo
-# Generated: 2027-01-01 22:08:18 UTC
+# Generated: 2027-01-01 23:08:31 UTC
 # Do not edit manually - this file is auto-generated
 
 A2NEW 🔑 SKCC #30876
@@ -14050,7 +14050,7 @@ KK4DRT 🔑 SKCC #20027
 KK4DSD 🔑 SKCC #10768
 KK4DSR 🔑 SKCC #22621
 KK4DWH 🔑 SKCC #26940
-KK4DX 🔑 SKCC #30581
+KK4DX 🔑 SKCC #30581C
 KK4E 🔑 SKCC #22067
 KK4EAF 🔑 SKCC #9370
 KK4EHH 🔑 SKCC #16292
