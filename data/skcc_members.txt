@@ -1,5 +1,5 @@
 # SKCC Callsign Notes for Ham2K PoLo
-# Generated: 2027-01-01 23:08:31 UTC
+# Generated: 2027-01-02 00:08:45 UTC
 # Do not edit manually - this file is auto-generated
 
 A2NEW 🔑 SKCC #30876
@@ -4448,6 +4448,7 @@ IU7QCI 🔑 SKCC #26744
 IU7RAL 🔑 SKCC #30419
 IU7RAW 🔑 SKCC #28682
 IU7RBN 🔑 SKCC #29189C
+IU7SGC 🔑 FILIPPO SKCC #31749
 IU7TUV 🔑 Davide SKCC #31639
 IU7WPL 🔑 Ivo Girolamo SKCC #31458
 IU8ACL 🔑 SKCC #17806
